@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" viewBox="0 0 860 570" font-family="Helvetica,Arial,sans-serif">
+<rect width="860" height="570" fill="#0f1115"/>
+<text x="430" y="40" fill="#e8c27a" font-size="22" text-anchor="middle" font-weight="bold">Multi-Platform Text Scheduler</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8c27a"/></marker></defs>
+<rect x="110" y="70" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="103.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Weekly content source</text>
+<line x1="430" y1="124" x2="430" y2="146" stroke="#e8c27a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="110" y="150" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="183.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Per-platform rewrite (limits &amp; tone)</text>
+<line x1="430" y1="204" x2="430" y2="226" stroke="#e8c27a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="110" y="230" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="263.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Duplicate check</text>
+<line x1="430" y1="284" x2="430" y2="306" stroke="#e8c27a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="110" y="310" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="343.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Scheduler (fixed slots)</text>
+<line x1="430" y1="364" x2="430" y2="386" stroke="#e8c27a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="110" y="390" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="423.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Publish</text>
+<line x1="430" y1="444" x2="430" y2="466" stroke="#e8c27a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="110" y="470" width="640" height="54" rx="12" fill="#1b1f27" stroke="#e8c27a" stroke-width="1.5"/>
+<text x="430" y="503.0" fill="#f2f2f2" font-size="17" text-anchor="middle">Weekly refill</text>
+</svg>
